@@ -10,6 +10,7 @@
     android:background="#FAFAFA"
     tools:context=".MainActivity">
 
+    <!-- Header -->
     <TextView
         android:id="@+id/textTitle"
         android:layout_width="0dp"
@@ -21,6 +22,8 @@
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Nama -->
     <TextView
         android:id="@+id/textNama"
         android:layout_width="0dp"
@@ -45,6 +48,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
+    <!-- Email -->
     <TextView
         android:id="@+id/textEmail"
         android:layout_width="0dp"
@@ -70,6 +74,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
+    <!-- Password -->
     <TextView
         android:id="@+id/textPassword"
         android:layout_width="0dp"
@@ -95,6 +100,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
+    <!-- Gender Selection -->
     <TextView
         android:id="@+id/textGender"
         android:layout_width="0dp"
